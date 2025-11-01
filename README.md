@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+# Nexlify eCommerce
 
-First, run the development server:
+**A Modern, Responsive & JSON-Powered E-commerce Platform**  
+Built with **Next.js 14**, **Tailwind CSS**, **Shadcn UI**, **Stripe**, and **Serverless JSON Backend**
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+![Next.js](https://img.shields.io/badge/next.js-14.2.0-black?style=flat&logo=next.js)
+![TypeScript](https://img.shields.io/badge/typescript-5.5-blue?style=flat&logo=typescript)
+![Tailwind](https://img.shields.io/badge/tailwind_css-3.4-38B2AC?style=flat&logo=tailwind-css)
+![Stripe](https://img.shields.io/badge/stripe-15.0-626CD9?style=flat&logo=stripe)
+![JSON](https://img.shields.io/badge/backend-json-yellow?style=flat)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+</div>
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Live Demo
+> 🔗 [https://nexlify-ecommerce.vercel.app](https://nexlify-ecommerce.vercel.app) *(after deploy)*
 
-## Learn More
+> **Test Card**: `4242 4242 4242 4242` | `12/34` | `123`
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Key Features
+- Product catalog with search & filters  
+- Shopping cart + wishlist  
+- Product reviews & ratings  
+- Stripe checkout  
+- Admin dashboard (CRUD)  
+- Dark mode + animations  
+- 100% JSON backend (no database)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Tech Stack
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```text
+Framework:     Next.js 14 (App Router)
+Language:      TypeScript
+Styling:       Tailwind CSS + Shadcn UI
+State:         Zustand
+Data:          React Query + JSON files
+Payments:      Stripe Checkout
+Animations:    Framer Motion
+Backend:       Next.js API Routes + JSON (fs)
+Deployment:    Vercel
