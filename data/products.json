@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones Pro",
+    "description": "Premium noise-cancelling headphones with 30-hour battery life",
+    "price": 299.99,
+    "category": "Electronics",
+    "image": "https://via.placeholder.com/300x200",
+    "stock": 15,
+    "rating": 4.5,
+    "reviews": []
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch X1",
+    "description": "Fitness tracking, heart rate, sleep monitor",
+    "price": 199.99,
+    "category": "Wearables",
+    "image": "https://via.placeholder.com/300x200",
+    "stock": 8,
+    "rating": 4.2,
+    "reviews": []
+  },
+  {
+    "id": 3,
+    "name": "Laptop Stand",
+    "description": "Ergonomic aluminum stand for 13-17 inch laptops",
+    "price": 49.99,
+    "category": "Accessories",
+    "image": "https://via.placeholder.com/300x200",
+    "stock": 25,
+    "rating": 4.8,
+    "reviews": []
+  }
+]
